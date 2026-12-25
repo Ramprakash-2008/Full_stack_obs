@@ -1,0 +1,17 @@
+Aim: To install and configure the required software and frameworks for Full Stack Web Development, including Node.js, Express.js, Angular, React.js and MongoDB.
+
+Overview:
+
+This experiment introduces the essential tools used in full-stack web development. Node.js provides a JavaScript runtime environment for backend development, while Express.js simplifies the creation of web servers and APIs. Angular and React.js are used to develop interactive user interfaces. MongoDB is a NoSQL database used to store and manage application data.
+
+The experiment focuses on installing each technology, configuring the development environment, verifying successful installation, and understanding the basic purpose of each tool.
+
+Software Required:
+1. Node.js and npm
+2. Express.js
+3. Angular CLI
+4. React.js
+5. MongoDB Community Server
+6. MongoDB Compass
+7. Visual Studio Code
+Expected Outcome: Successfully install and configure all the required tools and frameworks and prepare a development environment for building full-stack web applications.
